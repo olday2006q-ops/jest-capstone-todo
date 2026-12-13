@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`summarizeTasks вернуть объект { total, active, done, titles } 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Хлеб",
+    "Молоко",
+    "Каша",
+  ],
+  "total": 3,
+}
+`;
